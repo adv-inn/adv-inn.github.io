@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Adventurers Inn — Every great quest begins at the inn.</title>
-<meta name="description" content="Discover Futaba for League of Legends, Deckify for Steam Deck, the Memory Flower fix for Phantom Blade Zero, and other tools from Adventurers Inn.">
+<meta name="description" content="Discover Futaba for League of Legends, Deckify for Steam Deck, quest fixes for Phantom Blade Zero, and other tools from Adventurers Inn.">
 <link rel="icon" type="image/png" href="adv-inn.png">
 <style>
   *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -81,7 +81,7 @@
     animation:fadeUp .8s ease .6s forwards;
   }
   .downloads{
-    width:min(100%, 660px);
+    width:min(100%, 800px);
     margin-top:2rem;
     border-top:1px solid var(--accent-dim);
     padding-top:1rem;
@@ -91,7 +91,7 @@
   .downloads p{letter-spacing:.06em}
   .download-list{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(4,1fr);
     margin-top:1rem;
   }
   .download-list a{
@@ -474,7 +474,7 @@
   <p class="tagline" data-i18n="tagline">"Every great quest begins at the inn."</p>
   <p class="desc" data-i18n="hero_desc">One adventurer brings build advice into a match. Another puts music controls a tap away on Steam Deck. A third finds a missing flower that stalled a quest. At the inn, we build tools for moments like these.</p>
   <div class="downloads">
-    <p><span data-i18n="downloads">Total downloads</span> <b>51,304</b> · <time datetime="2026-12-21">2026.12.21</time></p>
+    <p><span data-i18n="downloads">Total downloads</span> <b>53,422</b> · <time datetime="2026-12-21">2026.12.21</time></p>
     <div class="download-list">
       <a href="#futaba">
         <strong>17,232</strong>
@@ -493,6 +493,12 @@
         <span data-i18n="pbz_name">Phantom Blade Zero</span>
         <small>Nexus Mods</small>
         <small data-i18n="pbz_short">Memory Flower Fix</small>
+      </a>
+      <a href="#fragment-iii">
+        <strong>2,118</strong>
+        <span data-i18n="pbz_name">Phantom Blade Zero</span>
+        <small>Nexus Mods</small>
+        <small data-i18n="fragment_short">Fragment III Fix</small>
       </a>
     </div>
   </div>
@@ -626,6 +632,29 @@
       </div>
     </div>
 
+    <!-- Fragment III Fix -->
+    <div class="timeline-item" id="fragment-iii">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2026.11.01 · Nexus Mods</div>
+      <div class="timeline-card card-pbz">
+        <div class="card-header">
+          <svg class="card-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 19h28m-25 0v6q0 10 11 10t11-10v-6M16 19v-6h5v6m10 0v-6h5v6M20 34l-2 5m14-5 2 5"/>
+            <path d="M21 24v5m5-5v5m5-5v5"/>
+          </svg>
+          <div>
+            <h3 data-i18n="pbz_name">Phantom Blade Zero</h3>
+            <div class="card-subtitle" data-i18n="fragment_sub">Giant Saber · Fragment III Fix</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p data-i18n="fragment_desc">Defeat Bi Feng before speaking to the caged warrior and the game can mark the warrior as dead. This mod clears that flag so you can speak to him, complete the Giant Saber tale and collect Ritual Cauldron Fragment III.</p>
+          <div class="card-tags"><span>UE4SS</span><span>Lua</span><span>Mod</span></div>
+          <a class="card-link" href="https://www.nexusmods.com/phantombladezero/mods/338" data-i18n="view_nexus">View on Nexus Mods</a>
+        </div>
+      </div>
+    </div>
+
     <!-- More to come -->
     <div class="timeline-item">
       <div class="timeline-dot"></div>
@@ -658,6 +687,9 @@ const i18n = {
     pbz_short: '不灭侠胆修复',
     pbz_sub: '「不灭侠胆」记忆之花修复 Mod',
     pbz_desc: '四朵记忆之花，偏偏少了一朵。「不灭侠胆」支线里，有时击败 NPC 后花没有出现，任务就卡住了。这个 Mod 让漏掉的花重新出现在原地，也能修复集齐四朵后仍无法交付的存档。',
+    fragment_short: '横刀修复',
+    fragment_sub: '「横刀」宝鼎碎片三修复 Mod',
+    fragment_desc: '在枷笼山，先击杀毕峰再去找笼中的江湖豪杰，游戏可能会误判豪杰已死。这个 Mod 只清除这条错误记录，让你能和他对话、交付「横刀」异闻，拿到宝鼎碎片三。',
     ft_sub: '英雄联盟对局助手',
     ft_desc: '海克斯强化三选一，倒计时还在走。Futaba 直接识别屏幕上的强化卡，把当前英雄选各项强化的胜率和搭配建议放在卡片下方，选之前不用再切出去查攻略。',
     ft_count: '含更新包',
@@ -694,6 +726,9 @@ const i18n = {
     pbz_short: 'Memory Flower Fix',
     pbz_sub: 'Undying Heroic Spirit · Memory Flower Fix',
     pbz_desc: 'The quest needs four Memory Flowers. Sometimes a defeated NPC drops none. This mod restores missing flowers where the encounters took place and lets players finish the quest if it stalls even after they collect all four.',
+    fragment_short: 'Fragment III Fix',
+    fragment_sub: 'Giant Saber · Fragment III Fix',
+    fragment_desc: 'Defeat Bi Feng before speaking to the caged warrior and the game can mark the warrior as dead. This mod clears that flag so you can speak to him, complete the Giant Saber tale and collect Ritual Cauldron Fragment III.',
     ft_sub: 'League of Legends companion',
     ft_desc: 'Three Augments to choose from and the clock is ticking. Futaba reads the cards on screen and shows win rates and synergies for your champion right below each choice. You can keep the game in view.',
     ft_count: 'Includes updates',
@@ -730,6 +765,9 @@ const i18n = {
     pbz_short: '記憶の花の修正',
     pbz_sub: '「不滅侠胆」進行不能バグ修正 Mod',
     pbz_desc: '必要な花は4輪。ところが、NPC を倒しても花が出現せず、クエストが進まなくなることがあります。この Mod は欠けた花を元の場所に復元し、4輪そろえても報告できない場合にも対応します。',
+    fragment_short: '横刀の進行バグ修正',
+    fragment_sub: '「横刀」宝鼎の欠片・三の入手バグ修正 Mod',
+    fragment_desc: '檻の中の武人と話す前に畢峰を倒すと、武人が死亡扱いになることがあります。この Mod は誤った死亡フラグだけを解除します。武人と話して「横刀」を完了し、宝鼎の欠片・三を受け取れるようになります。',
     ft_sub: 'リーグ・オブ・レジェンド用アシスタント',
     ft_desc: '制限時間内に3つのオーグメントから1つを選ぶとき、Futaba が画面上のカードを読み取り、使用中のチャンピオンの勝率や相性のよい組み合わせを各候補の下に表示します。攻略情報を探しに別の画面を開く必要はありません。',
     ft_count: '更新分を含む',
