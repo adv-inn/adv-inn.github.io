@@ -334,31 +334,6 @@
   }
   .card-link + .card-link{margin-left:1.2rem}
 
-  /* Status badge */
-  .status{
-    display:inline-flex;
-    align-items:center;
-    gap:.35rem;
-    font-size:.72rem;
-    letter-spacing:.06em;
-    text-transform:uppercase;
-    padding:.3rem .8rem;
-    border-radius:2rem;
-    margin-left:.8rem;
-  }
-  .status-dev{
-    background:rgba(201,169,110,.1);
-    color:var(--accent);
-    border:1px solid rgba(201,169,110,.2);
-  }
-  .status-dot{
-    width:6px;
-    height:6px;
-    border-radius:50%;
-    background:var(--accent);
-    animation:pulse 2s infinite;
-  }
-
   /* Footer */
   .footer{
     text-align:center;
@@ -385,10 +360,6 @@
   @keyframes fadeUp{
     from{opacity:0;transform:translateY(20px)}
     to{opacity:1;transform:translateY(0)}
-  }
-  @keyframes pulse{
-    0%,100%{opacity:1}
-    50%{opacity:.4}
   }
 
   /* Language Switcher */
@@ -445,7 +416,6 @@
     .timeline-dot{left:-2.2rem}
     .card-header{padding:1.4rem 1.2rem 1rem;gap:.8rem;flex-wrap:wrap}
     .card-header div{flex:1;min-width:8rem}
-    .status{margin-left:0}
     .card-body .card-link{margin:1rem 1rem 0 0}
     .card-body{padding:0 1.2rem 1.4rem}
     .section{padding:3rem 1.2rem}
@@ -531,7 +501,7 @@
     <!-- FullStop -->
     <div class="timeline-item">
       <div class="timeline-dot" style="border-color:var(--fullstop-accent)"></div>
-      <div class="timeline-date" data-i18n="fs_date">2025.12.13 · Released</div>
+      <div class="timeline-date">2025.12.13</div>
       <div class="timeline-card card-fullstop">
         <div class="card-header">
           <img class="card-icon" src="fullstop.png" alt="FullStop Logo" style="border-radius:12px">
@@ -539,7 +509,6 @@
             <h3>FullStop.</h3>
             <div class="card-subtitle">Spotify Focus Someone.</div>
           </div>
-          <span class="status status-dev"><span class="status-dot"></span><span data-i18n="status_dev">Released</span></span>
         </div>
         <div class="card-body">
           <p data-i18n="fs_desc1">
@@ -705,8 +674,6 @@ const i18n = {
     tag_tools: '跨平台工具',
     quest_log: 'Quest Log',
     quest_log_sub: '产品时间线',
-    fs_date: '2025.12.13 · 已发布',
-    status_dev: '已发布',
     fs_desc1: '一款全平台 Spotify 专注播放器。不要算法推荐，只要你"已经认定的"。选择你想专注的艺术家，挑选聆听心境，让音乐回归纯粹。',
     fs_desc2: '内置深度分页遍历系统、动态中位数平衡算法、Artist Sovereignty 加权评分——你听到的，是歌手希望你听到的样子。',
     view_github: '在 GitHub 查看',
@@ -744,8 +711,6 @@ const i18n = {
     tag_tools: 'Cross-Platform Tools',
     quest_log: 'Quest Log',
     quest_log_sub: 'Product timeline',
-    fs_date: '2025.12.13 · Released',
-    status_dev: 'Released',
     fs_desc1: 'A cross-platform Spotify focused player. No algorithm recommendations — only the artists you\'ve already chosen. Pick your artist, choose your listening mood, and let the music stay pure.',
     fs_desc2: 'Built-in deep pagination traversal, dynamic median balancing algorithm, and Artist Sovereignty weighted scoring — what you hear is what the artist intended.',
     view_github: 'View on GitHub',
@@ -783,8 +748,6 @@ const i18n = {
     tag_tools: 'クロスプラットフォームツール',
     quest_log: 'Quest Log',
     quest_log_sub: 'プロダクトタイムライン',
-    fs_date: '2025.12.13 · リリース済み',
-    status_dev: 'リリース済み',
     fs_desc1: 'クロスプラットフォーム対応の Spotify フォーカスプレイヤー。アルゴリズムのおすすめは不要——あなたが「すでに決めた」アーティストだけ。集中したいアーティストを選び、リスニングムードを選んで、音楽を純粋に。',
     fs_desc2: 'ディープページネーション走査システム、動的中央値バランスアルゴリズム、Artist Sovereignty 加重スコアリングを内蔵——あなたが聴くのは、アーティストが届けたかった音です。',
     view_github: 'GitHub で見る',
