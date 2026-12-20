@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Adventurers Inn — Every great quest begins at the inn.</title>
-<meta name="description" content="Adventurers Inn - A gathering place for wandering developers and digital craftsmen.">
+<meta name="description" content="Discover Futaba for League of Legends, the Memory Flower fix for Phantom Blade Zero, and other tools from Adventurers Inn.">
 <link rel="icon" type="image/png" href="adv-inn.png">
 <style>
   *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -38,7 +38,7 @@
     align-items:center;
     justify-content:center;
     text-align:center;
-    padding:2rem;
+    padding:5rem 1.2rem 7rem;
     position:relative;
   }
   .hero::before{
@@ -80,9 +80,42 @@
     opacity:0;
     animation:fadeUp .8s ease .6s forwards;
   }
+  .downloads{
+    width:min(100%, 540px);
+    margin-top:2rem;
+    border-top:1px solid var(--accent-dim);
+    padding-top:1rem;
+    font-size:.8rem;
+    color:var(--text-dim);
+  }
+  .downloads p{letter-spacing:.06em}
+  .download-pair{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    margin-top:1rem;
+  }
+  .download-pair a{
+    text-decoration:none;
+    color:var(--text);
+    padding:0 .35rem;
+  }
+  .download-pair a + a{border-left:1px solid var(--border)}
+  .download-pair strong{
+    display:block;
+    color:var(--accent);
+    font:normal clamp(2rem,5vw,2.8rem)/1.25 Georgia,serif;
+    font-variant-numeric:lining-nums tabular-nums;
+    margin-bottom:.3rem;
+  }
+  .download-pair a:is(:hover,:focus-visible) strong{color:#ffdf9d}
+  .download-pair small{
+    display:block;
+    font-size:.76rem;
+    color:var(--text-dim);
+  }
   .hero .scroll-hint{
     position:absolute;
-    bottom:2.5rem;
+    bottom:1rem;
     opacity:0;
     animation:fadeUp .8s ease 1s forwards;
   }
@@ -157,6 +190,7 @@
     background:linear-gradient(to bottom,var(--accent-dim),var(--border),transparent);
   }
   .timeline-item{
+    scroll-margin-top:5rem;
     position:relative;
     margin-bottom:4rem;
     opacity:0;
@@ -286,9 +320,15 @@
   }
   .card-futaba .card-tags span{
     background:rgba(200,16,46,.08);
-    color:var(--futaba-red);
+    color:#ff899c;
     border:1px solid rgba(200,16,46,.15);
   }
+
+  .card-pbz .card-icon,.card-pbz .card-tags span{
+    background:rgba(201,169,110,.09);
+    color:var(--accent);
+  }
+  .card-link + .card-link{margin-left:1.2rem}
 
   /* Status badge */
   .status{
@@ -383,9 +423,16 @@
 
   /* Responsive */
   @media(max-width:600px){
+    .hero-logo{width:100px;height:100px;margin-bottom:1rem}
+    .hero h1{font-size:clamp(1.5rem,7.3vw,2rem)}
+    .hero .tagline{font-size:.95rem}
+    .hero .desc{margin-top:1rem}
     .timeline{padding-left:2.2rem}
     .timeline-dot{left:-2.2rem}
-    .card-header{padding:1.4rem 1.2rem 1rem}
+    .card-header{padding:1.4rem 1.2rem 1rem;gap:.8rem;flex-wrap:wrap}
+    .card-header div{flex:1;min-width:8rem}
+    .status{margin-left:0}
+    .card-body .card-link{margin:1rem 1rem 0 0}
     .card-body{padding:0 1.2rem 1.4rem}
     .section{padding:3rem 1.2rem}
     .lang-switcher{top:.8rem;right:.8rem}
@@ -411,9 +458,24 @@
   >
   <h1>Adventurers Inn</h1>
   <p class="tagline" data-i18n="tagline">"Every great quest begins at the inn."</p>
-  <p class="desc" data-i18n="hero_desc" data-i18n-html>
-    Welcome to <strong>Adventurer's Tavern</strong>.<br><br>A digital sanctuary inspired by classic JRPG taverns and cyber culture. We're open not only to developers, but to every wanderer exploring the cyber world.<br><br>Here you can rest, share stories from your travels, equip the latest Artifacts forged from code, gain powerful Buffs, and prepare for your next expedition.
-  </p>
+  <p class="desc" data-i18n="hero_desc">One adventurer brings build advice into a match. Another finds a missing flower that stalled a quest. At the inn, we build tools for moments like these.</p>
+  <div class="downloads">
+    <p><span data-i18n="downloads">Total downloads</span> · <time datetime="2026-12-21">2026.12.21</time></p>
+    <div class="download-pair">
+      <a href="#futaba">
+        <strong>17,232</strong>
+        Futaba
+        <small>GitHub Releases</small>
+        <small data-i18n="ft_count">Includes updates</small>
+      </a>
+      <a href="#pbz">
+        <strong>31,694</strong>
+        <span data-i18n="pbz_name">Phantom Blade Zero</span>
+        <small>Nexus Mods</small>
+        <small data-i18n="pbz_short">Memory Flower Fix</small>
+      </a>
+    </div>
+  </div>
   <div class="scroll-hint">
     <span></span>
     <small data-i18n="scroll_hint">Explore</small>
@@ -426,6 +488,7 @@
   <p class="section-sub" data-i18n="quest_focus_sub">Our adventure directions</p>
   <div class="about-tags">
     <span class="tag" data-i18n="tag_game">Game Data Analytics</span>
+    <span class="tag" data-i18n="tag_mod">Game Mods</span>
     <span class="tag" data-i18n="tag_stream">Live Streaming Tech</span>
     <span class="tag" data-i18n="tag_media">New Media Applications</span>
     <span class="tag" data-i18n="tag_tools">Cross-Platform Tools</span>
@@ -445,7 +508,7 @@
       <div class="timeline-date" data-i18n="fs_date">2025.12.13 · Released</div>
       <div class="timeline-card card-fullstop">
         <div class="card-header">
-          <img class="card-icon" src="https://raw.githubusercontent.com/adv-inn/FullStop/main/assets/icon/logo.png" alt="FullStop Logo" style="border-radius:12px">
+          <img class="card-icon" src="fullstop.png" alt="FullStop Logo" style="border-radius:12px">
           <div>
             <h3>FullStop.</h3>
             <div class="card-subtitle">Spotify Focus Someone.</div>
@@ -473,6 +536,55 @@
       </div>
     </div>
 
+    <!-- Futaba -->
+    <div class="timeline-item" id="futaba">
+      <div class="timeline-dot" style="border-color:var(--futaba-red)"></div>
+      <div class="timeline-date">2026.02 · GitHub Releases</div>
+      <div class="timeline-card card-futaba">
+        <div class="card-header">
+          <img class="card-icon" src="futaba.png" alt="">
+          <div>
+            <h3>Futaba</h3>
+            <div class="card-subtitle" data-i18n="ft_sub">League of Legends companion</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p data-i18n="ft_desc">Three Augments to choose from and the clock is ticking. Futaba reads the cards on screen and shows win rates and synergies for your champion right below each choice. You can keep the game in view.</p>
+          <div class="card-tags"><span>Tauri</span><span>OCR</span><span>Windows</span></div>
+          <a class="card-link" href="https://github.com/adv-inn/Futaba/releases" data-i18n="view_releases">Download Futaba</a>
+          <a class="card-link" href="https://github.com/adv-inn/Futaba" data-i18n="view_github">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Phantom Blade Zero -->
+    <div class="timeline-item" id="pbz">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2026.10.31 · Nexus Mods</div>
+      <div class="timeline-card card-pbz">
+        <div class="card-header">
+          <svg class="card-icon" viewBox="-26 -26 52 52" fill="currentColor" aria-hidden="true">
+            <path id="petal" d="M0 -18Q-9 -9 0 -3Q9 -9 0 -18"/>
+            <use href="#petal" transform="rotate(72)"/>
+            <use href="#petal" transform="rotate(144)"/>
+            <use href="#petal" transform="rotate(216)"/>
+            <use href="#petal" transform="rotate(288)"/>
+            <circle r="2"/>
+          </svg>
+          <div>
+            <h3 data-i18n="pbz_name">Phantom Blade Zero</h3>
+            <div class="card-subtitle" data-i18n="pbz_sub">Undying Heroic Spirit · Memory Flower Fix</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p data-i18n="pbz_desc">The quest needs four Memory Flowers. Sometimes a defeated NPC drops none. This mod restores missing flowers where the encounters took place and lets players finish the quest if it stalls even after they collect all four.</p>
+          <div class="card-tags"><span>UE4SS</span><span>Lua</span><span>Mod</span></div>
+          <a class="card-link" href="https://www.nexusmods.com/phantombladezero/mods/259" data-i18n="view_nexus">View on Nexus Mods</a>
+          <a class="card-link" href="https://github.com/adv-inn/PBZ_UHSMFF" data-i18n="view_github">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+
     <!-- More to come -->
     <div class="timeline-item">
       <div class="timeline-dot"></div>
@@ -487,7 +599,7 @@
 
 <!-- Footer -->
 <footer class="footer">
-  <p data-i18n="footer" data-i18n-html>&copy; 2025 <a href="https://github.com/adv-inn">Adventurers Inn</a>. Like any good adventure, the journey unfolds at its own pace.</p>
+  <p data-i18n="footer" data-i18n-html>&copy; 2025–2026 <a href="https://github.com/adv-inn">Adventurers Inn</a>. Like any good adventure, the journey unfolds at its own pace.</p>
   <p class="innkeeper" data-i18n="innkeeper" data-i18n-html>Innkeeper: <a href="https://github.com/0chencc">@0chencc</a></p>
 </footer>
 
@@ -495,8 +607,19 @@
 // i18n translations
 const i18n = {
   zh: {
-    tagline: '"每一段伟大的冒险，都始于旅馆。"',
-    hero_desc: '欢迎来到<strong>冒险者旅馆</strong>（Adventurer\'s Tavern）。<br><br>这里是一座灵感源自经典 JRPG 酒馆与赛博文化的数字避难所。我们不仅仅为开发者开放，更欢迎每一位在赛博世界中探索的流浪者。<br><br>在此，你可以卸下疲惫，分享旅途见闻；也可以装备我们用代码精密锻造的最新工具（Artifacts），调整状态，获取强力增益（Buffs），从容筹备你的下一次远征。',
+    tagline: '「每一段伟大的冒险，都始于酒馆。」',
+    hero_desc: '酒馆里，每个人都有自己的拿手活。有人把出装建议带进对局，有人找回任务里消失的花。我们的工具，常常始于玩家的一句「要是能这样就好了」。',
+    downloads: '累计下载量',
+    pbz_name: '影之刃零',
+    pbz_short: '不灭侠胆修复',
+    pbz_sub: '「不灭侠胆」记忆之花修复 Mod',
+    pbz_desc: '四朵记忆之花，偏偏少了一朵。「不灭侠胆」支线里，有时击败 NPC 后花没有出现，任务就卡住了。这个 Mod 让漏掉的花重新出现在原地，也能修复集齐四朵后仍无法交付的存档。',
+    ft_sub: '英雄联盟对局助手',
+    ft_desc: '海克斯强化三选一，倒计时还在走。Futaba 直接识别屏幕上的强化卡，把当前英雄选各项强化的胜率和搭配建议放在卡片下方，选之前不用再切出去查攻略。',
+    ft_count: '含更新包',
+    tag_mod: '游戏模组',
+    view_nexus: '在 Nexus Mods 查看',
+    view_releases: '下载 Futaba',
     scroll_hint: '探索',
     quest_focus: 'Quest Focus',
     quest_focus_sub: '我们的冒险方向',
@@ -512,13 +635,24 @@ const i18n = {
     fs_desc2: '内置深度分页遍历系统、动态中位数平衡算法、Artist Sovereignty 加权评分——你听到的，是歌手希望你听到的样子。',
     view_github: '在 GitHub 查看',
     future: '未来',
-    more_quests: '更多冒险正在旅馆中酝酿……',
-    footer: '&copy; 2025 <a href="https://github.com/adv-inn">Adventurers Inn</a> 如同一切伟大的冒险，旅途自有其节奏。',
-    innkeeper: '旅馆老板：<a href="https://github.com/0chencc">@0chencc</a>',
+    more_quests: '更多冒险正在酒馆中酝酿……',
+    footer: '&copy; 2025–2026 <a href="https://github.com/adv-inn">Adventurers Inn</a> 如同一切伟大的冒险，旅途自有其节奏。',
+    innkeeper: '酒馆老板：<a href="https://github.com/0chencc">@0chencc</a>',
   },
   en: {
     tagline: '"Every great quest begins at the inn."',
-    hero_desc: 'Welcome to <strong>Adventurer\'s Tavern</strong>.<br><br>A digital sanctuary inspired by classic JRPG taverns and cyber culture. We\'re open not only to developers, but to every wanderer exploring the cyber world.<br><br>Here you can rest, share stories from your travels, equip the latest Artifacts forged from code, gain powerful Buffs, and prepare for your next expedition.',
+    hero_desc: 'One adventurer brings build advice into a match. Another finds a missing flower that stalled a quest. At the inn, we build tools for moments like these.',
+    downloads: 'Total downloads',
+    pbz_name: 'Phantom Blade Zero',
+    pbz_short: 'Memory Flower Fix',
+    pbz_sub: 'Undying Heroic Spirit · Memory Flower Fix',
+    pbz_desc: 'The quest needs four Memory Flowers. Sometimes a defeated NPC drops none. This mod restores missing flowers where the encounters took place and lets players finish the quest if it stalls even after they collect all four.',
+    ft_sub: 'League of Legends companion',
+    ft_desc: 'Three Augments to choose from and the clock is ticking. Futaba reads the cards on screen and shows win rates and synergies for your champion right below each choice. You can keep the game in view.',
+    ft_count: 'Includes updates',
+    tag_mod: 'Game Mods',
+    view_nexus: 'View on Nexus Mods',
+    view_releases: 'Download Futaba',
     scroll_hint: 'Explore',
     quest_focus: 'Quest Focus',
     quest_focus_sub: 'Our adventure directions',
@@ -535,12 +669,23 @@ const i18n = {
     view_github: 'View on GitHub',
     future: 'Future',
     more_quests: 'More quests are brewing at the inn...',
-    footer: '&copy; 2025 <a href="https://github.com/adv-inn">Adventurers Inn</a> Like any good adventure, the journey unfolds at its own pace.',
+    footer: '&copy; 2025–2026 <a href="https://github.com/adv-inn">Adventurers Inn</a> Like any good adventure, the journey unfolds at its own pace.',
     innkeeper: 'Innkeeper: <a href="https://github.com/0chencc">@0chencc</a>',
   },
   ja: {
-    tagline: '「すべての偉大な冒険は、宿屋から始まる。」',
-    hero_desc: '<strong>冒険者の宿屋</strong>（Adventurer\'s Tavern）へようこそ。<br><br>ここは、クラシック JRPG の酒場とサイバーカルチャーにインスパイアされたデジタルの避難所です。開発者だけでなく、サイバー世界を探索するすべての旅人を歓迎します。<br><br>疲れを癒し、旅の物語を分かち合い、コードで精密に鍛造された最新のアーティファクトを装備し、強力なバフを獲得して、次の冒険に備えましょう。',
+    tagline: '「すべての偉大な冒険は、酒場から始まる。」',
+    hero_desc: '対戦中に装備のヒントを届ける人もいれば、クエストで消えた花を取り戻す人もいる。冒険者の酒場に並ぶ道具は、プレイヤーの「こうできたらいいのに」から生まれます。',
+    downloads: '累計ダウンロード数',
+    pbz_name: 'Phantom Blade Zero',
+    pbz_short: '記憶の花の修正',
+    pbz_sub: '「不滅侠胆」進行不能バグ修正 Mod',
+    pbz_desc: '必要な花は4輪。ところが、NPC を倒しても花が出現せず、クエストが進まなくなることがあります。この Mod は欠けた花を元の場所に復元し、4輪そろえても報告できない場合にも対応します。',
+    ft_sub: 'リーグ・オブ・レジェンド用アシスタント',
+    ft_desc: '制限時間内に3つのオーグメントから1つを選ぶとき、Futaba が画面上のカードを読み取り、使用中のチャンピオンの勝率や相性のよい組み合わせを各候補の下に表示します。攻略情報を探しに別の画面を開く必要はありません。',
+    ft_count: '更新分を含む',
+    tag_mod: 'ゲーム Mod',
+    view_nexus: 'Nexus Mods で見る',
+    view_releases: 'Futaba をダウンロード',
     scroll_hint: '探索する',
     quest_focus: 'Quest Focus',
     quest_focus_sub: '私たちの冒険の方向性',
@@ -556,9 +701,9 @@ const i18n = {
     fs_desc2: 'ディープページネーション走査システム、動的中央値バランスアルゴリズム、Artist Sovereignty 加重スコアリングを内蔵——あなたが聴くのは、アーティストが届けたかった音です。',
     view_github: 'GitHub で見る',
     future: '未来',
-    more_quests: 'さらなるクエストが宿屋で醸造中……',
-    footer: '&copy; 2025 <a href="https://github.com/adv-inn">Adventurers Inn</a> 優れた冒険のように、旅はそのペースで進む。',
-    innkeeper: '宿屋の主人：<a href="https://github.com/0chencc">@0chencc</a>',
+    more_quests: 'さらなるクエストが酒場で準備中……',
+    footer: '&copy; 2025–2026 <a href="https://github.com/adv-inn">Adventurers Inn</a> 優れた冒険のように、旅はそのペースで進む。',
+    innkeeper: '酒場の主人：<a href="https://github.com/0chencc">@0chencc</a>',
   }
 };
 
